@@ -1,0 +1,18 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Admin extends Model
+{
+    protected $table = 'admins';
+    protected $primaryKey = 'admin_id';
+
+    protected $fillable = [
+        'username',
+        'password'
+    ];
+
+    public $timestamps = false;
+}
